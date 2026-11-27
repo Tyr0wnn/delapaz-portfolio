@@ -8,8 +8,7 @@ export default function Contact() {
 
   const links = [
     { label: 'Email', value: profile.email, href: `mailto:${profile.email}` },
-    { label: 'GitHub', value: 'github.com/tyronedelapaz', href: profile.github },
-    { label: 'LinkedIn', value: 'linkedin.com/in/tyronedelapaz', href: profile.linkedin },
+    { label: 'GitHub', value: 'github.com/Tyr0wnn', href: profile.github },
   ];
 
   return (

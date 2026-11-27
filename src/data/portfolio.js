@@ -11,18 +11,11 @@ export const profile = {
     'I am an Information Technology student at Gordon College, focusing on web development. I like turning ideas into working applications that are easy to use on both phones and computers.',
     'I pay attention to clean code, clear feedback for users, and accessibility basics such as readable colors, labels, and keyboard navigation.',
   ],
-  email: 'tyrone.delapaz@devmail.ph',
-  github: 'https://github.com/tyronedelapaz',
-  linkedin: 'https://linkedin.com/in/tyronedelapaz',
+  email: '202412041@gordoncollege.edu.ph',
+  github: 'https://github.com/Tyr0wnn',
 };
 
 export const timeline = [
-  {
-    period: '2024 – Present',
-    title: 'BS Information Technology',
-    organization: 'Gordon College, East Bajac-Bajac, Olongapo City',
-    details: 'Focusing on web development.',
-  },
   {
     period: '2026',
     title: 'FindOJT',
